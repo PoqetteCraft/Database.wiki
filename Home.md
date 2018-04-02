@@ -12,11 +12,6 @@ The command is `/database` or `/db` and the permission is `database.command`. It
 | `/database reconnect` | Disconnects and then attempts to connect again (if currently online) |
 | `/database plugins` | Lists all plugins currently registered with Database |
 
-
-
-
-
-
 # Using the API (DOs and DON'Ts)
 
 ### DO add the repository and dependency in maven
@@ -68,6 +63,7 @@ Please, just don't. You are given `Database` and events. That's all you should n
 # Planned features
 * Timer to periodically monitor the connection status in case something goes wrong
 * Event to call when a change occurs in the database status
+* Even simpler command aliases (e.g. /connect instead of /database connect)
 
 # Roadmap ideas
 * Multiple database servers w/ profiles for management?
