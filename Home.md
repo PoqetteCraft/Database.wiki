@@ -62,7 +62,6 @@ Please, just don't. You are given `Database` and events. That's all you should n
 
 # Planned features
 * Timer to periodically monitor the connection status in case something goes wrong
-* Even simpler command aliases (e.g. /connect instead of /database connect)
 
 # Roadmap ideas
 * Multiple database servers w/ profiles for management?
