@@ -60,9 +60,6 @@ Database plugin takes care of all plugins that need the database. If you registe
 Please, just don't. You are given `Database` and events. That's all you should need. If you need more we will give you more.
 
 
-# Planned features
-* Timer to periodically monitor the connection status in case something goes wrong
-
-# Roadmap ideas
+# Possible future ideas
 * Multiple database servers w/ profiles for management?
 * Admin alerts for downtimes?
