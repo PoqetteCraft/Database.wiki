@@ -28,20 +28,8 @@ You just need to add the following repository and dependency to `pom.xml`:
 <dependency>
     <groupId>com.github.PoqetteCraft</groupId>
     <artifactId>Database</artifactId>
-    <version>0.1.0</version>
+    <version>master-SNAPSHOT</version>
 </dependency>
-```
-If there is a Github release that is newer than 0.1.0 then change the version tag. Other than that, you're good to go!
-
-### DO extend `DatabasePlugin` instead of `JavaPlugin`
-
-Very straightforward, use
-```
-public class ExamplePlugin extends DatabasePlugin
-```
-instead of
-```
-public class ExamplePlugin extends JavaPlugin
 ```
 
 ### DO call `register()` inside `onEnable()`
@@ -51,9 +39,13 @@ public class ExamplePlugin extends JavaPlugin
 Database.register(this);
 ```
 
-### DO NOT access the database without checking if it `isOnline()`
+### DO depend on `Database` in `plugin.yml`
 
-Database plugin takes care of all plugins that need the database. If you register your plugin class, your boolean value will automatically be updated. You can check `isOnline()` to find out if you are connected. Attempting to access the database if the connection is offline will result in very bad errors. Please allow your plugin to silently fail and prevent normal usage in the case that database connection is unavailable. Or maybe use some other storage medium instead. It will be better for you and for me.
+Add this to your `plugin.yml`
+
+```
+depend: [Database]
+```
 
 ### DO NOT try to use classes other than the events or `Database`
 
